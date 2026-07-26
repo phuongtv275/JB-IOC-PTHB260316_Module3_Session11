@@ -1,0 +1,1765 @@
+2026-07-26 23:35:18.163 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Starting Session11ApplicationTests using Java 21.0.11 with PID 15319 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:35:18.164 INFO  [main] [req:] c.e.p.Session11ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:35:18.320 INFO  [background-preinit] [req:] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.0.Final
+2026-07-26 23:35:18.595 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:35:18.636 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 33 ms. Found 1 JPA repository interface.
+2026-07-26 23:35:18.905 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:35:18.957 INFO  [main] [req:] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-26 23:35:19.140 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:35:19.166 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-26 23:35:19.302 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:patientdb user=SA
+2026-07-26 23:35:19.304 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-26 23:35:19.325 WARN  [main] [req:] org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-26 23:35:19.340 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:patientdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: PATIENTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:35:20.045 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:35:20.088 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        id uuid not null,
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        updated_at timestamp(6) with time zone not null,
+        primary key (id)
+    )
+2026-07-26 23:35:20.093 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:35:20.160 INFO  [main] [req:] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-26 23:35:20.429 WARN  [main] [req:] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-26 23:35:20.788 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Started Session11ApplicationTests in 2.906 seconds (process running for 4.558)
+2026-07-26 23:35:20.824 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:35:20.848 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:35:20.850 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:35:20.858 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:35:20.897 INFO  [main] [req:] c.e.p.PatientControllerTests - Starting PatientControllerTests using Java 21.0.11 with PID 15319 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:35:20.897 INFO  [main] [req:] c.e.p.PatientControllerTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:35:21.110 INFO  [main] [req:] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-07-26 23:35:21.111 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-07-26 23:35:21.112 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-07-26 23:35:21.125 INFO  [main] [req:] c.e.p.PatientControllerTests - Started PatientControllerTests in 0.262 seconds (process running for 4.895)
+2026-07-26 23:35:21.177 INFO  [main] [req:c36f0ec5-cd89-45c1-92ea-69bc92436510] c.e.p.controller.PatientController - PatientController: Triggering intentional error endpoint
+2026-07-26 23:35:21.179 ERROR [main] [req:c36f0ec5-cd89-45c1-92ea-69bc92436510] c.e.p.e.GlobalExceptionHandler - Lỗi hệ thống xảy ra: 
+java.lang.ArithmeticException: Division by zero test
+	at com.example.patientmanagement.controller.PatientController.triggerError(PatientController.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at org.springframework.test.web.servlet.TestDispatcherServlet.service(TestDispatcherServlet.java:72)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.springframework.mock.web.MockFilterChain$ServletFilterProxy.doFilter(MockFilterChain.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at com.example.patientmanagement.filter.MdcLoggingFilter.doFilterInternal(MdcLoggingFilter.java:39)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:199)
+	at com.example.patientmanagement.PatientControllerTests.triggerError_shouldReturn500(PatientControllerTests.java:119)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:701)
+	at org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:502)
+	at org.junit.jupiter.engine.support.MethodReflectionUtils.invoke(MethodReflectionUtils.java:45)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:61)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:124)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:163)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:148)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:123)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:105)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:99)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:66)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:47)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:39)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:104)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:98)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invokeVoid(InterceptingExecutableInvoker.java:71)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$0(TestMethodTestDescriptor.java:219)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:215)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:157)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:57)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:56)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:203)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:168)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-07-26 23:35:21.272 INFO  [main] [req:d2c95ea8-4518-4033-bf88-fde93ac25040] c.e.p.controller.PatientController - PatientController: Searching patients with name: Nguyen
+2026-07-26 23:35:21.342 INFO  [main] [req:dd04f96c-cb51-4f76-8a43-081e5380fc82] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Cu Ba C
+2026-07-26 23:35:21.342 WARN  [main] [req:dd04f96c-cb51-4f76-8a43-081e5380fc82] c.e.p.controller.PatientController - PatientController: Warning - Patient age is greater than 120 years: 125 years old
+2026-07-26 23:35:21.353 INFO  [main] [req:17142924-9d48-4c41-a940-e31208d35a6b] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Tran Van B
+2026-07-26 23:35:21.368 INFO  [main] [req:77815a19-1d37-47c6-80ec-03a0f0171c19] c.e.p.controller.PatientController - PatientController: Getting patient by id: 7c714db8-67f8-434b-9a6c-bc9f85c9a2b4
+2026-07-26 23:35:21.371 WARN  [main] [req:77815a19-1d37-47c6-80ec-03a0f0171c19] c.e.p.e.GlobalExceptionHandler - Resource not found: Patient not found with id: 7c714db8-67f8-434b-9a6c-bc9f85c9a2b4
+2026-07-26 23:35:21.391 WARN  [main] [req:13a42d2a-d5df-4909-af17-4b0864f66aa3] c.e.p.e.GlobalExceptionHandler - Validation failed: [name: Patient name is required, age: Age must be greater than or equal to 0, gender: Gender is required]
+2026-07-26 23:35:21.417 INFO  [SpringApplicationShutdownHook] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:35:21.420 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-26 23:35:21.422 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-26 23:35:46.930 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Starting Session11ApplicationTests using Java 21.0.11 with PID 15973 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:35:46.931 INFO  [main] [req:] c.e.p.Session11ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:35:47.073 INFO  [background-preinit] [req:] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.0.Final
+2026-07-26 23:35:47.328 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:35:47.366 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 30 ms. Found 1 JPA repository interface.
+2026-07-26 23:35:47.673 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:35:47.721 INFO  [main] [req:] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-26 23:35:47.913 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:35:47.937 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-26 23:35:48.048 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:patientdb user=SA
+2026-07-26 23:35:48.049 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-26 23:35:48.063 WARN  [main] [req:] org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-26 23:35:48.075 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:patientdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: PATIENTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:35:48.575 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:35:48.618 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        id uuid not null,
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        updated_at timestamp(6) with time zone not null,
+        primary key (id)
+    )
+2026-07-26 23:35:48.624 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:35:48.686 INFO  [main] [req:] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-26 23:35:48.926 WARN  [main] [req:] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-26 23:35:49.230 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Started Session11ApplicationTests in 2.635 seconds (process running for 4.58)
+2026-07-26 23:35:49.264 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:35:49.287 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:35:49.289 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:35:49.299 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:35:49.346 INFO  [main] [req:] c.e.p.PatientControllerTests - Starting PatientControllerTests using Java 21.0.11 with PID 15973 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:35:49.347 INFO  [main] [req:] c.e.p.PatientControllerTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:35:49.599 INFO  [main] [req:] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-07-26 23:35:49.599 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-07-26 23:35:49.601 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-07-26 23:35:49.612 INFO  [main] [req:] c.e.p.PatientControllerTests - Started PatientControllerTests in 0.304 seconds (process running for 4.962)
+2026-07-26 23:35:49.665 INFO  [main] [req:c3d23f54-4991-4de3-b3fc-73941789550e] c.e.p.controller.PatientController - PatientController: Triggering intentional error endpoint
+2026-07-26 23:35:49.669 ERROR [main] [req:c3d23f54-4991-4de3-b3fc-73941789550e] c.e.p.e.GlobalExceptionHandler - Lỗi hệ thống xảy ra: 
+java.lang.ArithmeticException: Division by zero test
+	at com.example.patientmanagement.controller.PatientController.triggerError(PatientController.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at org.springframework.test.web.servlet.TestDispatcherServlet.service(TestDispatcherServlet.java:72)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.springframework.mock.web.MockFilterChain$ServletFilterProxy.doFilter(MockFilterChain.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at com.example.patientmanagement.filter.MdcLoggingFilter.doFilterInternal(MdcLoggingFilter.java:39)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:199)
+	at com.example.patientmanagement.PatientControllerTests.triggerError_shouldReturn500(PatientControllerTests.java:119)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:701)
+	at org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:502)
+	at org.junit.jupiter.engine.support.MethodReflectionUtils.invoke(MethodReflectionUtils.java:45)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:61)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:124)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:163)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:148)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:123)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:105)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:99)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:66)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:47)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:39)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:104)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:98)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invokeVoid(InterceptingExecutableInvoker.java:71)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$0(TestMethodTestDescriptor.java:219)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:215)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:157)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:57)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:56)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:203)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:168)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-07-26 23:35:49.779 INFO  [main] [req:736321dd-8535-4631-bf83-6a2fd0c11301] c.e.p.controller.PatientController - PatientController: Searching patients with name: Nguyen
+2026-07-26 23:35:49.871 INFO  [main] [req:4113f8da-170d-4463-a865-93ae395ebdf9] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Cu Ba C
+2026-07-26 23:35:49.872 WARN  [main] [req:4113f8da-170d-4463-a865-93ae395ebdf9] c.e.p.controller.PatientController - PatientController: Warning - Patient age is greater than 120 years: 125 years old
+2026-07-26 23:35:49.885 INFO  [main] [req:160ed78e-c51b-4af8-9d49-ff560e7c3afe] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Tran Van B
+2026-07-26 23:35:49.908 INFO  [main] [req:8a5360dc-20cf-4ac9-a198-bd583f58adb6] c.e.p.controller.PatientController - PatientController: Getting patient by id: e2de7025-af60-4244-9ee5-09d339ded85c
+2026-07-26 23:35:49.910 WARN  [main] [req:8a5360dc-20cf-4ac9-a198-bd583f58adb6] c.e.p.e.GlobalExceptionHandler - Resource not found: Patient not found with id: e2de7025-af60-4244-9ee5-09d339ded85c
+2026-07-26 23:35:49.935 WARN  [main] [req:38d7ed53-0ece-420f-9431-d52ba818429b] c.e.p.e.GlobalExceptionHandler - Validation failed: [name: Patient name is required, age: Age must be greater than or equal to 0, gender: Gender is required]
+2026-07-26 23:35:49.970 INFO  [SpringApplicationShutdownHook] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:35:49.973 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-26 23:35:49.976 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-26 23:36:59.360 INFO  [main] [req:] c.e.p.Session11Application - Starting Session11Application using Java 21.0.11 with PID 16227 (/home/trgphun/projects/personal/rikkei/module3/Session11/target/classes started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:36:59.362 INFO  [main] [req:] c.e.p.Session11Application - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:36:59.456 INFO  [background-preinit] [req:] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.0.Final
+2026-07-26 23:36:59.731 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:36:59.761 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 25 ms. Found 1 JPA repository interface.
+2026-07-26 23:37:00.018 INFO  [main] [req:] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-26 23:37:00.026 INFO  [main] [req:] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-26 23:37:00.027 INFO  [main] [req:] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-26 23:37:00.027 INFO  [main] [req:] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-26 23:37:00.053 INFO  [main] [req:] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 668 ms
+2026-07-26 23:37:00.178 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:37:00.207 INFO  [main] [req:] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-26 23:37:00.455 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:37:00.474 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-26 23:37:00.581 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:patientdb user=SA
+2026-07-26 23:37:00.582 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-26 23:37:00.597 WARN  [main] [req:] org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-26 23:37:00.610 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:patientdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: PATIENTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:37:01.146 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:37:01.182 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        id uuid not null,
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        updated_at timestamp(6) with time zone not null,
+        primary key (id)
+    )
+2026-07-26 23:37:01.187 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:37:01.236 INFO  [main] [req:] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-26 23:37:01.410 WARN  [main] [req:] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-26 23:37:01.633 INFO  [main] [req:] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-07-26 23:37:01.642 INFO  [main] [req:] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-26 23:37:01.646 INFO  [main] [req:] c.e.p.Session11Application - Started Session11Application in 2.645 seconds (process running for 3.037)
+2026-07-26 23:50:17.435 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Starting Session11ApplicationTests using Java 21.0.11 with PID 23601 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:50:17.436 INFO  [main] [req:] c.e.p.Session11ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:50:17.575 INFO  [background-preinit] [req:] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.0.Final
+2026-07-26 23:50:17.791 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:50:17.825 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 27 ms. Found 1 JPA repository interface.
+2026-07-26 23:50:18.067 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:50:18.107 INFO  [main] [req:] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-26 23:50:18.300 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:50:18.328 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-26 23:50:18.454 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:patientdb user=SA
+2026-07-26 23:50:18.456 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-26 23:50:18.474 WARN  [main] [req:] org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-26 23:50:18.488 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:patientdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: PATIENTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:50:18.972 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:50:19.008 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        id uuid not null,
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        updated_at timestamp(6) with time zone not null,
+        primary key (id)
+    )
+2026-07-26 23:50:19.013 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:50:19.063 INFO  [main] [req:] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-26 23:50:19.251 WARN  [main] [req:] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-26 23:50:19.521 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Started Session11ApplicationTests in 2.373 seconds (process running for 3.897)
+2026-07-26 23:50:19.543 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:50:19.557 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:50:19.558 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:50:19.562 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:50:19.591 INFO  [main] [req:] c.e.p.PatientControllerTests - Starting PatientControllerTests using Java 21.0.11 with PID 23601 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:50:19.591 INFO  [main] [req:] c.e.p.PatientControllerTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:50:19.740 INFO  [main] [req:] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-07-26 23:50:19.740 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-07-26 23:50:19.741 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 0 ms
+2026-07-26 23:50:19.750 INFO  [main] [req:] c.e.p.PatientControllerTests - Started PatientControllerTests in 0.184 seconds (process running for 4.126)
+2026-07-26 23:50:19.782 INFO  [main] [req:6e36042d-4b2b-4658-9c9e-e7aac2e0ad33] c.e.p.controller.PatientController - PatientController: Triggering intentional error endpoint
+2026-07-26 23:50:19.784 ERROR [main] [req:6e36042d-4b2b-4658-9c9e-e7aac2e0ad33] c.e.p.e.GlobalExceptionHandler - Lỗi hệ thống xảy ra: 
+java.lang.ArithmeticException: Division by zero test
+	at com.example.patientmanagement.controller.PatientController.triggerError(PatientController.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at org.springframework.test.web.servlet.TestDispatcherServlet.service(TestDispatcherServlet.java:72)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.springframework.mock.web.MockFilterChain$ServletFilterProxy.doFilter(MockFilterChain.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at com.example.patientmanagement.filter.MdcLoggingFilter.doFilterInternal(MdcLoggingFilter.java:39)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:199)
+	at com.example.patientmanagement.PatientControllerTests.triggerError_shouldReturn500(PatientControllerTests.java:119)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:701)
+	at org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:502)
+	at org.junit.jupiter.engine.support.MethodReflectionUtils.invoke(MethodReflectionUtils.java:45)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:61)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:124)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:163)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:148)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:123)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:105)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:99)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:66)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:47)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:39)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:104)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:98)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invokeVoid(InterceptingExecutableInvoker.java:71)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$0(TestMethodTestDescriptor.java:219)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:215)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:157)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:57)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:56)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:203)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:168)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-07-26 23:50:19.861 INFO  [main] [req:815de241-90a4-488a-943a-5f9e29041c77] c.e.p.controller.PatientController - PatientController: Searching patients with name: Nguyen
+2026-07-26 23:50:19.923 INFO  [main] [req:6229ccf3-8090-4000-b7d5-c4aadcc857f0] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Cu Ba C
+2026-07-26 23:50:19.923 WARN  [main] [req:6229ccf3-8090-4000-b7d5-c4aadcc857f0] c.e.p.controller.PatientController - PatientController: Warning - Patient age is greater than 120 years: 125 years old
+2026-07-26 23:50:19.930 INFO  [main] [req:1b2f9b85-ea65-49d1-baf6-e453a7f242de] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Tran Van B
+2026-07-26 23:50:19.940 INFO  [main] [req:9aaccba0-57b1-40b2-98f8-68018e459194] c.e.p.controller.PatientController - PatientController: Getting patient by id: 9a88f781-390a-4c25-a7ea-d26ce6901f38
+2026-07-26 23:50:19.941 WARN  [main] [req:9aaccba0-57b1-40b2-98f8-68018e459194] c.e.p.e.GlobalExceptionHandler - Resource not found: Patient not found with id: 9a88f781-390a-4c25-a7ea-d26ce6901f38
+2026-07-26 23:50:19.951 WARN  [main] [req:992e5606-2216-4f13-9d07-2eec1ad87f38] c.e.p.e.GlobalExceptionHandler - Validation failed: [name: Patient name is required, gender: Gender is required, age: Age must be greater than or equal to 0]
+2026-07-26 23:50:19.969 INFO  [SpringApplicationShutdownHook] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:50:19.971 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-26 23:50:19.972 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-26 23:52:09.092 INFO  [SpringApplicationShutdownHook] [req:] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-26 23:52:09.095 INFO  [tomcat-shutdown] [req:] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-26 23:52:09.098 INFO  [SpringApplicationShutdownHook] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:52:09.100 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-26 23:52:09.101 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-26 23:53:48.632 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Starting Session11ApplicationTests using Java 21.0.11 with PID 24851 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:53:48.633 INFO  [main] [req:] c.e.p.Session11ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:53:48.750 INFO  [background-preinit] [req:] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.0.Final
+2026-07-26 23:53:48.981 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:53:49.015 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 27 ms. Found 1 JPA repository interface.
+2026-07-26 23:53:49.249 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:53:49.278 INFO  [main] [req:] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-26 23:53:49.532 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:53:49.553 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-26 23:53:49.668 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:patientdb user=SA
+2026-07-26 23:53:49.669 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-26 23:53:49.684 WARN  [main] [req:] org.hibernate.orm.deprecation - HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-26 23:53:49.700 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:patientdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: PATIENTDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:53:50.238 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:53:50.274 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        id uuid not null,
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        updated_at timestamp(6) with time zone not null,
+        primary key (id)
+    )
+2026-07-26 23:53:50.279 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:53:50.328 INFO  [main] [req:] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-26 23:53:50.516 WARN  [main] [req:] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-26 23:53:50.772 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Started Session11ApplicationTests in 2.4 seconds (process running for 3.081)
+2026-07-26 23:53:51.137 INFO  [SpringApplicationShutdownHook] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:53:51.139 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-26 23:53:51.141 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-26 23:54:18.998 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Starting Session11ApplicationTests using Java 21.0.11 with PID 25262 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:54:18.999 INFO  [main] [req:] c.e.p.Session11ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:54:19.135 INFO  [background-preinit] [req:] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.0.Final
+2026-07-26 23:54:19.360 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:54:19.400 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 34 ms. Found 1 JPA repository interface.
+2026-07-26 23:54:19.673 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:54:19.706 INFO  [main] [req:] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-26 23:54:19.969 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:54:19.990 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-26 23:54:20.134 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@204c5ddf
+2026-07-26 23:54:20.135 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-26 23:54:20.181 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/rikkei]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.14
+	Default catalog/schema: rikkei/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:54:20.731 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:54:20.744 DEBUG [main] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:54:20.746 DEBUG [main] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:54:20.750 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        updated_at timestamp(6) with time zone not null,
+        id uuid not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        primary key (id)
+    )
+2026-07-26 23:54:20.765 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:54:20.819 INFO  [main] [req:] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-26 23:54:21.287 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Started Session11ApplicationTests in 2.596 seconds (process running for 3.269)
+2026-07-26 23:54:21.684 INFO  [SpringApplicationShutdownHook] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:54:21.684 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:54:21.686 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:54:21.693 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-26 23:54:21.695 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-26 23:54:55.209 INFO  [main] [req:] c.e.p.r.PatientRepositoryTests - Starting PatientRepositoryTests using Java 21.0.11 with PID 26046 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:54:55.210 INFO  [main] [req:] c.e.p.r.PatientRepositoryTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:54:55.318 INFO  [background-preinit] [req:] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.0.Final
+2026-07-26 23:54:55.413 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:54:55.448 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 29 ms. Found 1 JPA repository interface.
+2026-07-26 23:54:55.612 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:54:55.650 INFO  [main] [req:] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-26 23:54:55.909 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:54:55.929 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-26 23:54:56.039 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@adc3344
+2026-07-26 23:54:56.040 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-26 23:54:56.084 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/rikkei]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.14
+	Default catalog/schema: rikkei/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:54:56.608 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:54:56.621 DEBUG [main] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:54:56.623 DEBUG [main] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:54:56.627 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        updated_at timestamp(6) with time zone not null,
+        id uuid not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        primary key (id)
+    )
+2026-07-26 23:54:56.650 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:54:56.712 INFO  [main] [req:] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-26 23:54:56.833 INFO  [main] [req:] c.e.p.r.PatientRepositoryTests - Started PatientRepositoryTests in 1.923 seconds (process running for 2.64)
+2026-07-26 23:54:57.145 DEBUG [main] [req:] org.hibernate.SQL - 
+    insert 
+    into
+        patients
+        (age, created_at, gender, medical_condition, name, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-07-26 23:54:57.150 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (1:INTEGER) <- [35]
+2026-07-26 23:54:57.151 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-07-26T16:54:57.141622Z]
+2026-07-26 23:54:57.151 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [Male]
+2026-07-26 23:54:57.151 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [Flu]
+2026-07-26 23:54:57.151 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (5:VARCHAR) <- [Nguyen Van A]
+2026-07-26 23:54:57.152 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (6:TIMESTAMP_UTC) <- [2026-07-26T16:54:57.141651Z]
+2026-07-26 23:54:57.152 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (7:UUID) <- [db23c353-ded6-4ed5-a955-751a01937591]
+2026-07-26 23:54:57.485 DEBUG [main] [req:] org.hibernate.SQL - 
+    select
+        p1_0.id,
+        p1_0.age,
+        p1_0.created_at,
+        p1_0.gender,
+        p1_0.medical_condition,
+        p1_0.name,
+        p1_0.updated_at 
+    from
+        patients p1_0 
+    where
+        upper(p1_0.name) like upper(?) escape '\'
+2026-07-26 23:54:57.486 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [%nguyen%]
+2026-07-26 23:54:57.588 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:54:57.605 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:54:57.606 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:54:57.611 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:54:57.656 INFO  [main] [req:] c.e.p.PatientControllerTests - Starting PatientControllerTests using Java 21.0.11 with PID 26046 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:54:57.656 INFO  [main] [req:] c.e.p.PatientControllerTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:54:58.266 INFO  [main] [req:] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-07-26 23:54:58.267 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-07-26 23:54:58.268 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-07-26 23:54:58.283 INFO  [main] [req:] c.e.p.PatientControllerTests - Started PatientControllerTests in 0.664 seconds (process running for 4.091)
+2026-07-26 23:54:58.331 INFO  [main] [req:3463d056-7ed1-4b51-843f-bdd060491530] c.e.p.controller.PatientController - PatientController: Triggering intentional error endpoint
+2026-07-26 23:54:58.335 ERROR [main] [req:3463d056-7ed1-4b51-843f-bdd060491530] c.e.p.e.GlobalExceptionHandler - Lỗi hệ thống xảy ra: 
+java.lang.ArithmeticException: Division by zero test
+	at com.example.patientmanagement.controller.PatientController.triggerError(PatientController.java:69)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at org.springframework.test.web.servlet.TestDispatcherServlet.service(TestDispatcherServlet.java:72)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.springframework.mock.web.MockFilterChain$ServletFilterProxy.doFilter(MockFilterChain.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at com.example.patientmanagement.filter.MdcLoggingFilter.doFilterInternal(MdcLoggingFilter.java:39)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:199)
+	at com.example.patientmanagement.PatientControllerTests.triggerError_shouldReturn500(PatientControllerTests.java:127)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:701)
+	at org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:502)
+	at org.junit.jupiter.engine.support.MethodReflectionUtils.invoke(MethodReflectionUtils.java:45)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:61)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:124)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:163)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:148)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:123)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:105)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:99)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:66)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:47)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:39)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:104)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:98)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invokeVoid(InterceptingExecutableInvoker.java:71)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$0(TestMethodTestDescriptor.java:219)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:215)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:157)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:57)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:56)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:203)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:168)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-07-26 23:54:58.428 INFO  [main] [req:c2f76bd4-1d3c-462b-9bf1-1c2b8ebdf3d0] c.e.p.controller.PatientController - PatientController: Searching patients with name: Nguyen
+2026-07-26 23:54:58.500 INFO  [main] [req:9093fe76-ffd2-4a6e-b8d7-8aaa864207db] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Cu Ba C
+2026-07-26 23:54:58.500 WARN  [main] [req:9093fe76-ffd2-4a6e-b8d7-8aaa864207db] c.e.p.controller.PatientController - PatientController: Warning - Patient age is greater than 120 years: 125 years old
+2026-07-26 23:54:58.510 INFO  [main] [req:e9b6ed40-325c-4642-900d-ae861a7529fa] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Tran Van B
+2026-07-26 23:54:58.522 INFO  [main] [req:251b9245-6167-415b-9fe1-3fdbb12c4310] c.e.p.controller.PatientController - PatientController: Getting patient by id: 8acd9363-4f9f-4e04-9649-6419ca5af360
+2026-07-26 23:54:58.524 WARN  [main] [req:251b9245-6167-415b-9fe1-3fdbb12c4310] c.e.p.e.GlobalExceptionHandler - Resource not found: Patient not found with id: 8acd9363-4f9f-4e04-9649-6419ca5af360
+2026-07-26 23:54:58.538 WARN  [main] [req:1b88c0f9-15c0-4779-a086-d4bab175f532] c.e.p.e.GlobalExceptionHandler - Validation failed: [name: Patient name is required, gender: Gender is required, age: Age must be greater than or equal to 0]
+2026-07-26 23:54:58.550 ERROR [main] [req:86ab0d7f-c78e-4ec9-b5e9-a14ff623a671] c.e.p.e.GlobalExceptionHandler - Lỗi hệ thống xảy ra: 
+org.springframework.web.method.annotation.MethodArgumentTypeMismatchException: Method parameter 'id': Failed to convert value of type 'java.lang.String' to required type 'java.util.UUID'; Invalid UUID string: not-a-uuid
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.convertIfNecessary(AbstractNamedValueMethodArgumentResolver.java:295)
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.resolveArgument(AbstractNamedValueMethodArgumentResolver.java:134)
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122)
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at org.springframework.test.web.servlet.TestDispatcherServlet.service(TestDispatcherServlet.java:72)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.springframework.mock.web.MockFilterChain$ServletFilterProxy.doFilter(MockFilterChain.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at com.example.patientmanagement.filter.MdcLoggingFilter.doFilterInternal(MdcLoggingFilter.java:39)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:199)
+	at com.example.patientmanagement.PatientControllerTests.getPatientById_withMalformedUuid_shouldReturn400ValidationEnvelope(PatientControllerTests.java:117)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:701)
+	at org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:502)
+	at org.junit.jupiter.engine.support.MethodReflectionUtils.invoke(MethodReflectionUtils.java:45)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:61)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:124)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:163)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:148)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:123)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:105)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:99)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:66)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:47)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:39)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:104)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:98)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invokeVoid(InterceptingExecutableInvoker.java:71)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$0(TestMethodTestDescriptor.java:219)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:215)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:157)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:57)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:56)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:203)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:168)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+Caused by: java.lang.IllegalArgumentException: Invalid UUID string: not-a-uuid
+	at java.base/java.util.UUID.fromString1(UUID.java:282)
+	at java.base/java.util.UUID.fromString(UUID.java:260)
+	at org.springframework.beans.propertyeditors.UUIDEditor.setAsText(UUIDEditor.java:37)
+	at org.springframework.beans.TypeConverterDelegate.doConvertTextValue(TypeConverterDelegate.java:434)
+	at org.springframework.beans.TypeConverterDelegate.doConvertValue(TypeConverterDelegate.java:407)
+	at org.springframework.beans.TypeConverterDelegate.convertIfNecessary(TypeConverterDelegate.java:158)
+	at org.springframework.beans.TypeConverterSupport.convertIfNecessary(TypeConverterSupport.java:75)
+	at org.springframework.beans.TypeConverterSupport.convertIfNecessary(TypeConverterSupport.java:51)
+	at org.springframework.validation.DataBinder.convertIfNecessary(DataBinder.java:844)
+	at org.springframework.web.method.annotation.AbstractNamedValueMethodArgumentResolver.convertIfNecessary(AbstractNamedValueMethodArgumentResolver.java:287)
+	... 117 common frames omitted
+2026-07-26 23:54:58.577 INFO  [SpringApplicationShutdownHook] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:54:58.578 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:54:58.580 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:54:58.586 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-26 23:54:58.589 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-26 23:56:01.149 INFO  [main] [req:] c.e.p.r.PatientRepositoryTests - Starting PatientRepositoryTests using Java 21.0.11 with PID 26847 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:56:01.150 INFO  [main] [req:] c.e.p.r.PatientRepositoryTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:56:01.264 INFO  [background-preinit] [req:] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.0.Final
+2026-07-26 23:56:01.348 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:56:01.381 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 26 ms. Found 1 JPA repository interface.
+2026-07-26 23:56:01.553 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:56:01.586 INFO  [main] [req:] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-26 23:56:01.754 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:56:01.774 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-26 23:56:01.893 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@22dc9d46
+2026-07-26 23:56:01.894 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-26 23:56:01.939 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/rikkei]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.14
+	Default catalog/schema: rikkei/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:56:02.413 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:56:02.427 DEBUG [main] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:56:02.429 DEBUG [main] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:56:02.433 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        updated_at timestamp(6) with time zone not null,
+        id uuid not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        primary key (id)
+    )
+2026-07-26 23:56:02.458 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:56:02.527 INFO  [main] [req:] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-26 23:56:02.656 INFO  [main] [req:] c.e.p.r.PatientRepositoryTests - Started PatientRepositoryTests in 1.793 seconds (process running for 3.258)
+2026-07-26 23:56:02.695 DEBUG [main] [req:] org.hibernate.SQL - 
+    insert 
+    into
+        patients
+        (age, created_at, gender, medical_condition, name, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-07-26 23:56:02.699 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (1:INTEGER) <- [35]
+2026-07-26 23:56:02.700 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-07-26T16:56:02.690976Z]
+2026-07-26 23:56:02.700 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [Male]
+2026-07-26 23:56:02.700 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [Flu]
+2026-07-26 23:56:02.700 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (5:VARCHAR) <- [Nguyen Van A]
+2026-07-26 23:56:02.701 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (6:TIMESTAMP_UTC) <- [2026-07-26T16:56:02.691004Z]
+2026-07-26 23:56:02.701 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (7:UUID) <- [d6ca87e2-9aca-4d5e-ac9f-4a5c4ce20316]
+2026-07-26 23:56:02.965 DEBUG [main] [req:] org.hibernate.SQL - 
+    select
+        p1_0.id,
+        p1_0.age,
+        p1_0.created_at,
+        p1_0.gender,
+        p1_0.medical_condition,
+        p1_0.name,
+        p1_0.updated_at 
+    from
+        patients p1_0 
+    where
+        upper(p1_0.name) like upper(?) escape '\'
+2026-07-26 23:56:02.966 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [%nguyen%]
+2026-07-26 23:56:02.989 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.Session11ApplicationTests]: Session11ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:56:02.994 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.Session11ApplicationTests
+2026-07-26 23:56:02.997 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.Session11ApplicationTests]: Session11ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:56:02.998 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.Session11ApplicationTests
+2026-07-26 23:56:03.033 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Starting Session11ApplicationTests using Java 21.0.11 with PID 26847 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:56:03.033 INFO  [main] [req:] c.e.p.Session11ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:56:03.180 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:56:03.186 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 4 ms. Found 1 JPA repository interface.
+2026-07-26 23:56:03.282 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:56:03.294 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:56:03.295 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-07-26 23:56:03.305 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@7e941cc8
+2026-07-26 23:56:03.306 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-07-26 23:56:03.311 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/rikkei]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.14
+	Default catalog/schema: rikkei/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:56:03.335 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:56:03.336 DEBUG [main] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:56:03.337 DEBUG [main] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:56:03.349 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        updated_at timestamp(6) with time zone not null,
+        id uuid not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        primary key (id)
+    )
+2026-07-26 23:56:03.361 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:56:03.736 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Started Session11ApplicationTests in 0.731 seconds (process running for 4.337)
+2026-07-26 23:56:03.754 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:56:03.763 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:56:03.763 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:56:03.766 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:56:03.790 INFO  [main] [req:] c.e.p.PatientControllerTests - Starting PatientControllerTests using Java 21.0.11 with PID 26847 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:56:03.790 INFO  [main] [req:] c.e.p.PatientControllerTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:56:03.930 INFO  [main] [req:] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-07-26 23:56:03.930 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-07-26 23:56:03.931 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 1 ms
+2026-07-26 23:56:03.939 INFO  [main] [req:] c.e.p.PatientControllerTests - Started PatientControllerTests in 0.17 seconds (process running for 4.541)
+2026-07-26 23:56:03.977 INFO  [main] [req:6f93c22e-9f95-45d7-bcad-97bfc87e9e2d] c.e.p.controller.PatientController - PatientController: Triggering intentional error endpoint
+2026-07-26 23:56:03.978 ERROR [main] [req:6f93c22e-9f95-45d7-bcad-97bfc87e9e2d] c.e.p.e.GlobalExceptionHandler - Lỗi hệ thống xảy ra: 
+java.lang.ArithmeticException: Division by zero test
+	at com.example.patientmanagement.controller.PatientController.triggerError(PatientController.java:65)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at org.springframework.test.web.servlet.TestDispatcherServlet.service(TestDispatcherServlet.java:72)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.springframework.mock.web.MockFilterChain$ServletFilterProxy.doFilter(MockFilterChain.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at com.example.patientmanagement.filter.MdcLoggingFilter.doFilterInternal(MdcLoggingFilter.java:39)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:199)
+	at com.example.patientmanagement.PatientControllerTests.triggerError_shouldReturn500(PatientControllerTests.java:127)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:701)
+	at org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:502)
+	at org.junit.jupiter.engine.support.MethodReflectionUtils.invoke(MethodReflectionUtils.java:45)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:61)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:124)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:163)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:148)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:123)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:105)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:99)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:66)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:47)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:39)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:104)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:98)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invokeVoid(InterceptingExecutableInvoker.java:71)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$0(TestMethodTestDescriptor.java:219)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:215)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:157)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:57)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:56)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:203)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:168)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-07-26 23:56:04.049 INFO  [main] [req:a3d06fb7-699f-48cf-aa05-92f56d58a1c0] c.e.p.controller.PatientController - PatientController: Searching patients with name: Nguyen
+2026-07-26 23:56:04.105 INFO  [main] [req:0da08037-7098-4a6d-bfdb-8586f3f52d47] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Cu Ba C
+2026-07-26 23:56:04.113 INFO  [main] [req:b69aff70-0eb0-40d8-bea9-fe87ccdb7286] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Tran Van B
+2026-07-26 23:56:04.123 INFO  [main] [req:9b79181e-ca1b-4576-8827-c219311c9f6a] c.e.p.controller.PatientController - PatientController: Getting patient by id: 3dd68701-2262-42d1-a3dd-cf56e37b3ae0
+2026-07-26 23:56:04.124 WARN  [main] [req:9b79181e-ca1b-4576-8827-c219311c9f6a] c.e.p.e.GlobalExceptionHandler - Resource not found: Patient not found with id: 3dd68701-2262-42d1-a3dd-cf56e37b3ae0
+2026-07-26 23:56:04.133 WARN  [main] [req:3c754c9f-74fb-402b-bfe6-43ab18df8b79] c.e.p.e.GlobalExceptionHandler - Validation failed: [age: Age must be greater than or equal to 0, gender: Gender is required, name: Patient name is required]
+2026-07-26 23:56:04.143 WARN  [main] [req:7aa0758d-df8b-4ef6-931a-434dc23f79b6] c.e.p.e.GlobalExceptionHandler - Request parameter type mismatch: id: invalid value 'not-a-uuid'
+2026-07-26 23:56:04.158 INFO  [SpringApplicationShutdownHook] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:56:04.159 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:56:04.161 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:56:04.166 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-26 23:56:04.168 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-26 23:56:04.170 INFO  [SpringApplicationShutdownHook] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:56:04.170 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:56:04.171 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:56:04.172 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-07-26 23:56:04.173 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-07-26 23:56:07.743 INFO  [main] [req:] c.e.p.r.PatientRepositoryTests - Starting PatientRepositoryTests using Java 21.0.11 with PID 27132 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:56:07.744 INFO  [main] [req:] c.e.p.r.PatientRepositoryTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:56:07.863 INFO  [background-preinit] [req:] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.0.Final
+2026-07-26 23:56:07.964 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:56:07.998 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 28 ms. Found 1 JPA repository interface.
+2026-07-26 23:56:08.183 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:56:08.216 INFO  [main] [req:] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-26 23:56:08.389 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:56:08.408 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-26 23:56:08.514 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@22dc9d46
+2026-07-26 23:56:08.515 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-26 23:56:08.560 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/rikkei]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.14
+	Default catalog/schema: rikkei/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:56:09.015 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:56:09.027 DEBUG [main] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:56:09.029 DEBUG [main] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:56:09.032 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        updated_at timestamp(6) with time zone not null,
+        id uuid not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        primary key (id)
+    )
+2026-07-26 23:56:09.046 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:56:09.112 INFO  [main] [req:] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-26 23:56:09.244 INFO  [main] [req:] c.e.p.r.PatientRepositoryTests - Started PatientRepositoryTests in 1.793 seconds (process running for 3.272)
+2026-07-26 23:56:09.290 DEBUG [main] [req:] org.hibernate.SQL - 
+    insert 
+    into
+        patients
+        (age, created_at, gender, medical_condition, name, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-07-26 23:56:09.294 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (1:INTEGER) <- [35]
+2026-07-26 23:56:09.294 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-07-26T16:56:09.285364Z]
+2026-07-26 23:56:09.295 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [Male]
+2026-07-26 23:56:09.295 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [Flu]
+2026-07-26 23:56:09.295 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (5:VARCHAR) <- [Nguyen Van A]
+2026-07-26 23:56:09.295 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (6:TIMESTAMP_UTC) <- [2026-07-26T16:56:09.285395Z]
+2026-07-26 23:56:09.295 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (7:UUID) <- [a95c9e15-3ede-4a80-9f7d-79cb105943cf]
+2026-07-26 23:56:09.586 DEBUG [main] [req:] org.hibernate.SQL - 
+    select
+        p1_0.id,
+        p1_0.age,
+        p1_0.created_at,
+        p1_0.gender,
+        p1_0.medical_condition,
+        p1_0.name,
+        p1_0.updated_at 
+    from
+        patients p1_0 
+    where
+        upper(p1_0.name) like upper(?) escape '\'
+2026-07-26 23:56:09.587 TRACE [main] [req:] org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [%nguyen%]
+2026-07-26 23:56:09.612 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.Session11ApplicationTests]: Session11ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:56:09.617 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.Session11ApplicationTests
+2026-07-26 23:56:09.620 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.Session11ApplicationTests]: Session11ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:56:09.621 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.Session11ApplicationTests
+2026-07-26 23:56:09.661 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Starting Session11ApplicationTests using Java 21.0.11 with PID 27132 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:56:09.661 INFO  [main] [req:] c.e.p.Session11ApplicationTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:56:09.816 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:56:09.822 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 5 ms. Found 1 JPA repository interface.
+2026-07-26 23:56:09.922 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:56:09.935 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:56:09.936 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-07-26 23:56:09.946 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@7e941cc8
+2026-07-26 23:56:09.946 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-07-26 23:56:09.951 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/rikkei]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.14
+	Default catalog/schema: rikkei/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:56:09.974 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:56:09.975 DEBUG [main] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:56:09.976 DEBUG [main] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:56:09.989 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        updated_at timestamp(6) with time zone not null,
+        id uuid not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        primary key (id)
+    )
+2026-07-26 23:56:10.002 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:56:10.377 INFO  [main] [req:] c.e.p.Session11ApplicationTests - Started Session11ApplicationTests in 0.749 seconds (process running for 4.405)
+2026-07-26 23:56:10.399 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:56:10.408 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:56:10.408 INFO  [main] [req:] o.s.t.c.s.AnnotationConfigContextLoaderUtils - Could not detect default configuration classes for test class [com.example.patientmanagement.PatientControllerTests]: PatientControllerTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-07-26 23:56:10.411 INFO  [main] [req:] o.s.b.t.c.SpringBootTestContextBootstrapper - Found @SpringBootConfiguration com.example.patientmanagement.Session11Application for test class com.example.patientmanagement.PatientControllerTests
+2026-07-26 23:56:10.445 INFO  [main] [req:] c.e.p.PatientControllerTests - Starting PatientControllerTests using Java 21.0.11 with PID 27132 (started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:56:10.445 INFO  [main] [req:] c.e.p.PatientControllerTests - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:56:10.594 INFO  [main] [req:] o.s.b.t.m.w.SpringBootMockServletContext - Initializing Spring TestDispatcherServlet ''
+2026-07-26 23:56:10.594 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Initializing Servlet ''
+2026-07-26 23:56:10.596 INFO  [main] [req:] o.s.t.w.s.TestDispatcherServlet - Completed initialization in 2 ms
+2026-07-26 23:56:10.604 INFO  [main] [req:] c.e.p.PatientControllerTests - Started PatientControllerTests in 0.19 seconds (process running for 4.633)
+2026-07-26 23:56:10.635 INFO  [main] [req:f960ecc8-7e76-46ac-be21-74ff6435c84b] c.e.p.controller.PatientController - PatientController: Triggering intentional error endpoint
+2026-07-26 23:56:10.637 ERROR [main] [req:f960ecc8-7e76-46ac-be21-74ff6435c84b] c.e.p.e.GlobalExceptionHandler - Lỗi hệ thống xảy ra: 
+java.lang.ArithmeticException: Division by zero test
+	at com.example.patientmanagement.controller.PatientController.triggerError(PatientController.java:65)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at org.springframework.test.web.servlet.TestDispatcherServlet.service(TestDispatcherServlet.java:72)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.springframework.mock.web.MockFilterChain$ServletFilterProxy.doFilter(MockFilterChain.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at com.example.patientmanagement.filter.MdcLoggingFilter.doFilterInternal(MdcLoggingFilter.java:39)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.test.web.servlet.setup.MockMvcFilterDecorator.doFilter(MockMvcFilterDecorator.java:160)
+	at org.springframework.mock.web.MockFilterChain.doFilter(MockFilterChain.java:127)
+	at org.springframework.test.web.servlet.MockMvc.perform(MockMvc.java:199)
+	at com.example.patientmanagement.PatientControllerTests.triggerError_shouldReturn500(PatientControllerTests.java:127)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.junit.platform.commons.util.ReflectionUtils.invokeMethod(ReflectionUtils.java:701)
+	at org.junit.platform.commons.support.ReflectionSupport.invokeMethod(ReflectionSupport.java:502)
+	at org.junit.jupiter.engine.support.MethodReflectionUtils.invoke(MethodReflectionUtils.java:45)
+	at org.junit.jupiter.engine.execution.MethodInvocation.proceed(MethodInvocation.java:61)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$ValidatingInvocation.proceed(InvocationInterceptorChain.java:124)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.intercept(TimeoutExtension.java:163)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestableMethod(TimeoutExtension.java:148)
+	at org.junit.jupiter.engine.extension.TimeoutExtension.interceptTestMethod(TimeoutExtension.java:86)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker$ReflectiveInterceptorCall.lambda$ofVoidMethod$0(InterceptingExecutableInvoker.java:123)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.lambda$invoke$0(InterceptingExecutableInvoker.java:105)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain$InterceptedInvocation.proceed(InvocationInterceptorChain.java:99)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.proceed(InvocationInterceptorChain.java:66)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.chainAndInvoke(InvocationInterceptorChain.java:47)
+	at org.junit.jupiter.engine.execution.InvocationInterceptorChain.invoke(InvocationInterceptorChain.java:39)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:104)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invoke(InterceptingExecutableInvoker.java:98)
+	at org.junit.jupiter.engine.execution.InterceptingExecutableInvoker.invokeVoid(InterceptingExecutableInvoker.java:71)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.lambda$invokeTestMethod$0(TestMethodTestDescriptor.java:219)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.invokeTestMethod(TestMethodTestDescriptor.java:215)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:157)
+	at org.junit.jupiter.engine.descriptor.TestMethodTestDescriptor.execute(TestMethodTestDescriptor.java:70)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:176)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.invokeAll(SameThreadHierarchicalTestExecutorService.java:42)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$2(NodeTestTask.java:180)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$1(NodeTestTask.java:166)
+	at org.junit.platform.engine.support.hierarchical.Node.around(Node.java:138)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.lambda$executeRecursively$0(NodeTestTask.java:164)
+	at org.junit.platform.engine.support.hierarchical.ThrowableCollector.execute(ThrowableCollector.java:74)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.executeRecursively(NodeTestTask.java:163)
+	at org.junit.platform.engine.support.hierarchical.NodeTestTask.execute(NodeTestTask.java:116)
+	at org.junit.platform.engine.support.hierarchical.SameThreadHierarchicalTestExecutorService.submit(SameThreadHierarchicalTestExecutorService.java:36)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestExecutor.execute(HierarchicalTestExecutor.java:52)
+	at org.junit.platform.engine.support.hierarchical.HierarchicalTestEngine.execute(HierarchicalTestEngine.java:58)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.executeEngine(EngineExecutionOrchestrator.java:246)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.failOrExecuteEngine(EngineExecutionOrchestrator.java:218)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:179)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:108)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.lambda$execute$0(EngineExecutionOrchestrator.java:66)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.withInterceptedStreams(EngineExecutionOrchestrator.java:157)
+	at org.junit.platform.launcher.core.EngineExecutionOrchestrator.execute(EngineExecutionOrchestrator.java:65)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:125)
+	at org.junit.platform.launcher.core.DefaultLauncher.execute(DefaultLauncher.java:114)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at org.junit.platform.launcher.core.InterceptingLauncher.lambda$execute$2(InterceptingLauncher.java:57)
+	at org.junit.platform.launcher.core.ClasspathAlignmentCheckingLauncherInterceptor.intercept(ClasspathAlignmentCheckingLauncherInterceptor.java:25)
+	at org.junit.platform.launcher.core.InterceptingLauncher.execute(InterceptingLauncher.java:56)
+	at org.junit.platform.launcher.core.DelegatingLauncher.execute(DelegatingLauncher.java:58)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.apache.maven.surefire.api.util.ReflectionUtils.invokeMethodWithArray(ReflectionUtils.java:125)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.executeWithCancellationToken(LauncherAdapter.java:68)
+	at org.apache.maven.surefire.junitplatform.LauncherAdapter.execute(LauncherAdapter.java:54)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.execute(JUnitPlatformProvider.java:203)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invokeAllTests(JUnitPlatformProvider.java:168)
+	at org.apache.maven.surefire.junitplatform.JUnitPlatformProvider.invoke(JUnitPlatformProvider.java:136)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+2026-07-26 23:56:10.715 INFO  [main] [req:937bcfd1-8676-4056-9889-6479941fed2b] c.e.p.controller.PatientController - PatientController: Searching patients with name: Nguyen
+2026-07-26 23:56:10.775 INFO  [main] [req:160d331f-1e32-41a0-993c-260decf5dc78] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Cu Ba C
+2026-07-26 23:56:10.783 INFO  [main] [req:f73f8ac6-ae11-42e1-a0bb-e72d1a52db73] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Tran Van B
+2026-07-26 23:56:10.793 INFO  [main] [req:2f2f6458-00e6-4b82-8562-505f6be784b2] c.e.p.controller.PatientController - PatientController: Getting patient by id: 81ee3eb4-87f3-4b95-88e8-3e82f4df3d91
+2026-07-26 23:56:10.794 WARN  [main] [req:2f2f6458-00e6-4b82-8562-505f6be784b2] c.e.p.e.GlobalExceptionHandler - Resource not found: Patient not found with id: 81ee3eb4-87f3-4b95-88e8-3e82f4df3d91
+2026-07-26 23:56:10.808 WARN  [main] [req:14d5f06c-f3ce-4f09-88a7-124820bed893] c.e.p.e.GlobalExceptionHandler - Validation failed: [age: Age must be greater than or equal to 0, gender: Gender is required, name: Patient name is required]
+2026-07-26 23:56:10.817 WARN  [main] [req:9ce9d57f-bba0-49da-83f6-0225bf7ddd19] c.e.p.e.GlobalExceptionHandler - Request parameter type mismatch: id: invalid value 'not-a-uuid'
+2026-07-26 23:56:10.834 INFO  [SpringApplicationShutdownHook] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:56:10.835 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:56:10.836 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:56:10.841 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-26 23:56:10.844 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-26 23:56:10.847 INFO  [SpringApplicationShutdownHook] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:56:10.847 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    set client_min_messages = WARNING
+2026-07-26 23:56:10.848 DEBUG [SpringApplicationShutdownHook] [req:] org.hibernate.SQL - 
+    drop table if exists patients cascade
+2026-07-26 23:56:10.849 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown initiated...
+2026-07-26 23:56:10.851 INFO  [SpringApplicationShutdownHook] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Shutdown completed.
+2026-07-26 23:58:46.197 INFO  [main] [req:] c.e.p.Session11Application - Starting Session11Application using Java 21.0.11 with PID 27731 (/home/trgphun/projects/personal/rikkei/module3/Session11/target/classes started by trgphun in /home/trgphun/projects/personal/rikkei/module3/Session11)
+2026-07-26 23:58:46.198 INFO  [main] [req:] c.e.p.Session11Application - No active profile set, falling back to 1 default profile: "default"
+2026-07-26 23:58:46.291 INFO  [background-preinit] [req:] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.1.0.Final
+2026-07-26 23:58:46.519 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-26 23:58:46.559 INFO  [main] [req:] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 34 ms. Found 1 JPA repository interface.
+2026-07-26 23:58:46.798 INFO  [main] [req:] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-26 23:58:46.806 INFO  [main] [req:] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-26 23:58:46.807 INFO  [main] [req:] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-26 23:58:46.807 INFO  [main] [req:] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-26 23:58:46.833 INFO  [main] [req:] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 612 ms
+2026-07-26 23:58:46.926 INFO  [main] [req:] org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-07-26 23:58:46.954 INFO  [main] [req:] org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-07-26 23:58:47.194 INFO  [main] [req:] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-26 23:58:47.215 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-26 23:58:47.306 INFO  [main] [req:] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2b8cf049
+2026-07-26 23:58:47.307 INFO  [main] [req:] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-26 23:58:47.350 INFO  [main] [req:] o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/rikkei]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.14
+	Default catalog/schema: rikkei/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-07-26 23:58:47.857 INFO  [main] [req:] org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-07-26 23:58:47.891 DEBUG [main] [req:] org.hibernate.SQL - 
+    create table patients (
+        id uuid not null,
+        age integer not null,
+        created_at timestamp(6) with time zone not null,
+        gender varchar(255) not null,
+        medical_condition varchar(255),
+        name varchar(255) not null,
+        updated_at timestamp(6) with time zone not null,
+        primary key (id)
+    )
+2026-07-26 23:58:47.903 INFO  [main] [req:] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-26 23:58:47.949 INFO  [main] [req:] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-26 23:58:48.268 INFO  [main] [req:] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-07-26 23:58:48.285 INFO  [main] [req:] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-26 23:58:48.289 INFO  [main] [req:] c.e.p.Session11Application - Started Session11Application in 2.415 seconds (process running for 2.617)
+2026-07-26 23:59:06.462 INFO  [http-nio-8080-exec-1] [req:] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-26 23:59:06.462 INFO  [http-nio-8080-exec-1] [req:] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-26 23:59:06.463 INFO  [http-nio-8080-exec-1] [req:] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-07-26 23:59:06.580 INFO  [http-nio-8080-exec-1] [req:scenario-normal] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Nguyen Van A
+2026-07-26 23:59:06.587 INFO  [http-nio-8080-exec-1] [req:scenario-normal] c.e.p.service.PatientServiceImpl - Received request to add patient with name: Nguyen Van A
+2026-07-26 23:59:06.587 TRACE [http-nio-8080-exec-1] [req:scenario-normal] c.e.p.service.PatientServiceImpl - Patient request details: age=35, gender=Male, condition=Flu
+2026-07-26 23:59:06.605 TRACE [http-nio-8080-exec-1] [req:scenario-normal] c.e.p.service.PatientServiceImpl - Successfully saved patient with ID: 9e5bd8b8-0e51-4fe6-ad48-217b6fbc6b52
+2026-07-26 23:59:06.616 DEBUG [http-nio-8080-exec-1] [req:scenario-normal] org.hibernate.SQL - 
+    insert 
+    into
+        patients
+        (age, created_at, gender, medical_condition, name, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-07-26 23:59:06.617 TRACE [http-nio-8080-exec-1] [req:scenario-normal] org.hibernate.orm.jdbc.bind - binding parameter (1:INTEGER) <- [35]
+2026-07-26 23:59:06.618 TRACE [http-nio-8080-exec-1] [req:scenario-normal] org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-07-26T16:59:06.610336Z]
+2026-07-26 23:59:06.618 TRACE [http-nio-8080-exec-1] [req:scenario-normal] org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [Male]
+2026-07-26 23:59:06.618 TRACE [http-nio-8080-exec-1] [req:scenario-normal] org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [Flu]
+2026-07-26 23:59:06.618 TRACE [http-nio-8080-exec-1] [req:scenario-normal] org.hibernate.orm.jdbc.bind - binding parameter (5:VARCHAR) <- [Nguyen Van A]
+2026-07-26 23:59:06.619 TRACE [http-nio-8080-exec-1] [req:scenario-normal] org.hibernate.orm.jdbc.bind - binding parameter (6:TIMESTAMP_UTC) <- [2026-07-26T16:59:06.610379Z]
+2026-07-26 23:59:06.619 TRACE [http-nio-8080-exec-1] [req:scenario-normal] org.hibernate.orm.jdbc.bind - binding parameter (7:UUID) <- [9e5bd8b8-0e51-4fe6-ad48-217b6fbc6b52]
+2026-07-26 23:59:06.677 INFO  [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] c.e.p.controller.PatientController - PatientController: Received request to add patient with name: Cu Ong Le Van C
+2026-07-26 23:59:06.677 INFO  [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] c.e.p.service.PatientServiceImpl - Received request to add patient with name: Cu Ong Le Van C
+2026-07-26 23:59:06.678 TRACE [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] c.e.p.service.PatientServiceImpl - Patient request details: age=125, gender=Male, condition=Old Age
+2026-07-26 23:59:06.678 WARN  [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] c.e.p.service.PatientServiceImpl - Patient age is abnormally high: 125 years old for patient Cu Ong Le Van C
+2026-07-26 23:59:06.678 TRACE [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] c.e.p.service.PatientServiceImpl - Successfully saved patient with ID: 3d596356-7e85-41f9-aabf-df658ece959e
+2026-07-26 23:59:06.678 DEBUG [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] org.hibernate.SQL - 
+    insert 
+    into
+        patients
+        (age, created_at, gender, medical_condition, name, updated_at, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?)
+2026-07-26 23:59:06.679 TRACE [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] org.hibernate.orm.jdbc.bind - binding parameter (1:INTEGER) <- [125]
+2026-07-26 23:59:06.679 TRACE [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] org.hibernate.orm.jdbc.bind - binding parameter (2:TIMESTAMP_UTC) <- [2026-07-26T16:59:06.678757Z]
+2026-07-26 23:59:06.679 TRACE [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] org.hibernate.orm.jdbc.bind - binding parameter (3:VARCHAR) <- [Male]
+2026-07-26 23:59:06.679 TRACE [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] org.hibernate.orm.jdbc.bind - binding parameter (4:VARCHAR) <- [Old Age]
+2026-07-26 23:59:06.679 TRACE [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] org.hibernate.orm.jdbc.bind - binding parameter (5:VARCHAR) <- [Cu Ong Le Van C]
+2026-07-26 23:59:06.679 TRACE [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] org.hibernate.orm.jdbc.bind - binding parameter (6:TIMESTAMP_UTC) <- [2026-07-26T16:59:06.678765Z]
+2026-07-26 23:59:06.679 TRACE [http-nio-8080-exec-2] [req:ec3327fc-cea1-43f5-8fbc-e6471307e0ef] org.hibernate.orm.jdbc.bind - binding parameter (7:UUID) <- [3d596356-7e85-41f9-aabf-df658ece959e]
+2026-07-26 23:59:06.702 WARN  [http-nio-8080-exec-3] [req:359f0d69-4ee6-48fd-a7ae-72e03acf970f] c.e.p.e.GlobalExceptionHandler - Validation failed: [age: Age must be greater than or equal to 0, gender: Gender is required, name: Patient name is required]
+2026-07-26 23:59:06.720 INFO  [http-nio-8080-exec-4] [req:1fef9842-3f2a-47a0-83ee-e6066243ecf3] c.e.p.controller.PatientController - PatientController: Searching patients with name: Nguyen
+2026-07-26 23:59:06.721 TRACE [http-nio-8080-exec-4] [req:1fef9842-3f2a-47a0-83ee-e6066243ecf3] c.e.p.service.PatientServiceImpl - Searching patients with keyword: Nguyen
+2026-07-26 23:59:06.982 DEBUG [http-nio-8080-exec-4] [req:1fef9842-3f2a-47a0-83ee-e6066243ecf3] org.hibernate.SQL - 
+    select
+        p1_0.id,
+        p1_0.age,
+        p1_0.created_at,
+        p1_0.gender,
+        p1_0.medical_condition,
+        p1_0.name,
+        p1_0.updated_at 
+    from
+        patients p1_0 
+    where
+        upper(p1_0.name) like upper(?) escape '\'
+2026-07-26 23:59:06.983 TRACE [http-nio-8080-exec-4] [req:1fef9842-3f2a-47a0-83ee-e6066243ecf3] org.hibernate.orm.jdbc.bind - binding parameter (1:VARCHAR) <- [%Nguyen%]
+2026-07-26 23:59:06.994 TRACE [http-nio-8080-exec-4] [req:1fef9842-3f2a-47a0-83ee-e6066243ecf3] c.e.p.service.PatientServiceImpl - Found 1 patients matching search query 'Nguyen'
+2026-07-26 23:59:07.009 INFO  [http-nio-8080-exec-5] [req:2f600ead-e505-4dec-8897-67e77e68bbeb] c.e.p.controller.PatientController - PatientController: Fetching page of patients
+2026-07-26 23:59:07.010 TRACE [http-nio-8080-exec-5] [req:2f600ead-e505-4dec-8897-67e77e68bbeb] c.e.p.service.PatientServiceImpl - Retrieving paginated list of patients. Page: 0, Size: 100
+2026-07-26 23:59:07.018 DEBUG [http-nio-8080-exec-5] [req:2f600ead-e505-4dec-8897-67e77e68bbeb] org.hibernate.SQL - 
+    select
+        p1_0.id,
+        p1_0.age,
+        p1_0.created_at,
+        p1_0.gender,
+        p1_0.medical_condition,
+        p1_0.name,
+        p1_0.updated_at 
+    from
+        patients p1_0 
+    offset
+        ? rows 
+    fetch
+        first ? rows only
+2026-07-26 23:59:07.018 TRACE [http-nio-8080-exec-5] [req:2f600ead-e505-4dec-8897-67e77e68bbeb] org.hibernate.orm.jdbc.bind - binding parameter (1:INTEGER) <- [0]
+2026-07-26 23:59:07.019 TRACE [http-nio-8080-exec-5] [req:2f600ead-e505-4dec-8897-67e77e68bbeb] org.hibernate.orm.jdbc.bind - binding parameter (2:INTEGER) <- [100]
+2026-07-26 23:59:07.024 WARN  [http-nio-8080-exec-5] [req:2f600ead-e505-4dec-8897-67e77e68bbeb] o.s.d.w.c.SpringDataJackson3Configuration$PageModule$WarningLoggingModifier - Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-07-26 23:59:07.037 WARN  [http-nio-8080-exec-6] [req:403ff377-7706-4cb1-a8cd-17c173a940fb] c.e.p.e.GlobalExceptionHandler - Request parameter type mismatch: id: invalid value 'not-a-uuid'
+2026-07-26 23:59:07.047 INFO  [http-nio-8080-exec-7] [req:db5d69a8-c0c7-46e9-9f51-ef6215738114] c.e.p.controller.PatientController - PatientController: Getting patient by id: 00000000-0000-0000-0000-000000000000
+2026-07-26 23:59:07.048 TRACE [http-nio-8080-exec-7] [req:db5d69a8-c0c7-46e9-9f51-ef6215738114] c.e.p.service.PatientServiceImpl - Fetching patient details for ID: 00000000-0000-0000-0000-000000000000
+2026-07-26 23:59:07.051 DEBUG [http-nio-8080-exec-7] [req:db5d69a8-c0c7-46e9-9f51-ef6215738114] org.hibernate.SQL - 
+    select
+        p1_0.id,
+        p1_0.age,
+        p1_0.created_at,
+        p1_0.gender,
+        p1_0.medical_condition,
+        p1_0.name,
+        p1_0.updated_at 
+    from
+        patients p1_0 
+    where
+        p1_0.id=?
+2026-07-26 23:59:07.052 TRACE [http-nio-8080-exec-7] [req:db5d69a8-c0c7-46e9-9f51-ef6215738114] org.hibernate.orm.jdbc.bind - binding parameter (1:UUID) <- [00000000-0000-0000-0000-000000000000]
+2026-07-26 23:59:07.056 WARN  [http-nio-8080-exec-7] [req:db5d69a8-c0c7-46e9-9f51-ef6215738114] c.e.p.e.GlobalExceptionHandler - Resource not found: Patient not found with id: 00000000-0000-0000-0000-000000000000
+2026-07-26 23:59:07.064 INFO  [http-nio-8080-exec-9] [req:c90480e8-f233-4ac0-9440-2fc20b4bfd0b] c.e.p.controller.PatientController - PatientController: Triggering intentional error endpoint
+2026-07-26 23:59:07.065 TRACE [http-nio-8080-exec-9] [req:c90480e8-f233-4ac0-9440-2fc20b4bfd0b] c.e.p.service.PatientServiceImpl - Triggering intentional runtime error for logging demonstration
+2026-07-26 23:59:07.065 ERROR [http-nio-8080-exec-9] [req:c90480e8-f233-4ac0-9440-2fc20b4bfd0b] c.e.p.e.GlobalExceptionHandler - Lỗi hệ thống xảy ra: 
+java.lang.ArithmeticException: Test division by zero: system error simulation
+	at com.example.patientmanagement.service.PatientServiceImpl.triggerError(PatientServiceImpl.java:76)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:715)
+	at com.example.patientmanagement.service.PatientServiceImpl$$SpringCGLIB$$0.triggerError(<generated>)
+	at com.example.patientmanagement.controller.PatientController.triggerError(PatientController.java:65)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at com.example.patientmanagement.filter.MdcLoggingFilter.doFilterInternal(MdcLoggingFilter.java:39)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1272)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1801)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
